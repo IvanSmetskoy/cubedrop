@@ -1,0 +1,32 @@
+{
+  "name": "cubedrop",
+  "version": "1.0.0",
+  "description": "CubeDrop - Addictive puzzle game",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "build": "cp index.html www/ && cp manifest.json www/ && cp sw.js www/",
+    "cap:sync": "npx cap sync",
+    "cap:open": "npx cap open android",
+    "cap:build": "cd android && ./gradlew bundleRelease"
+  },
+  "keywords": [
+    "game",
+    "puzzle",
+    "cubedrop"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@capacitor-community/admob": "^8.0.0",
+    "@capacitor/android": "^8.1.0",
+    "@capacitor/cli": "^8.1.0",
+    "@capacitor/core": "^8.1.0",
+    "@capacitor/haptics": "^8.0.1",
+    "@capacitor/splash-screen": "^8.0.1",
+    "@capacitor/status-bar": "^8.0.1"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3"
+  }
+}

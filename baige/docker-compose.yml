@@ -1,0 +1,10 @@
+services:
+  horseqazaq:
+    build: .
+    container_name: horseqazaq
+    restart: unless-stopped
+    ports:
+      - "8081:8081"
+    environment:
+      - PORT=8081
+      - BOT_TOKEN=8337459239:AAHbXjLyiNmv7laoSCwhDwc0EetFmGWVn04

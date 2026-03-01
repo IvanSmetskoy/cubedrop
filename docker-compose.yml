@@ -1,0 +1,17 @@
+services:
+  bounceorbit:
+    build: .
+    container_name: bounceorbit
+    restart: unless-stopped
+    ports:
+      - "8080:8080"
+    volumes:
+      - bo-data:/data
+    environment:
+      - PORT=8080
+      - DATA_DIR=/data
+      - BOT_TOKEN=8456970480:AAFvcwu1-f4cDah_I2b0Fv2VmVcK1ef_8gk
+      - ADMIN_PASS=bOrbit_adm1n_2026xQ7
+
+volumes:
+  bo-data:

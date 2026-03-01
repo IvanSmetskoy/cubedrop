@@ -1,0 +1,19 @@
+{
+  "name": "CubeDrop - Puzzle Game",
+  "short_name": "CubeDrop",
+  "description": "Addictive puzzle game. Place blocks, clear lines, beat your high score!",
+  "start_url": "/",
+  "display": "fullscreen",
+  "orientation": "portrait",
+  "background_color": "#0a0a1a",
+  "theme_color": "#0a0a1a",
+  "categories": ["games", "entertainment"],
+  "icons": [
+    {
+      "src": "data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'><rect width='512' height='512' rx='80' fill='%230a0a1a'/><rect x='80' y='80' width='140' height='140' rx='20' fill='%23ff6b6b'/><rect x='240' y='80' width='140' height='140' rx='20' fill='%23ffd93d'/><rect x='80' y='240' width='140' height='140' rx='20' fill='%234d96ff'/><rect x='240' y='240' width='140' height='140' rx='20' fill='%236bcb77'/><rect x='320' y='320' width='120' height='120' rx='18' fill='%239b59b6'/></svg>",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
